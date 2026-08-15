@@ -59,15 +59,3 @@ Currently our prototype supports the following features:
 #### Offline Services
 * Users can use SMS Help Service or IVRS to receive details about nearby shelters.
 * Providing a system capable of allowing users to communicate using a Bluetooth based mesh network at a time of no cellular network availability.
-
-## Credits:
-#### Team SyncX:
-* [Sanika Biwalkar](https://www.github.com/sanikabiwalkar)
-* [Prathamesh Mhapsekar](https://github.com/prathmesh36)
-* [Mandar Mhapsekar](https://github.com/mandar10)
-* [Raj Patel](https://www.github.com/Raj-7799)
-* [Aniket Mhatre](https://github.com/aniketmhatre88)
-* [Ronak Doshi](https://github.com/Ronak-59)
-#### Mentors:
-* [Sahil Mhapsekar](https://www.github.com/apherio)
-* Archana Nanade
